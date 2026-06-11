@@ -1,15 +1,8 @@
 # Marketplace
 
-## Inital Hello World!
-
-Recommended repo layout
-
-- **App**
-  - **HelloWorld**
-  - Shopper
-  - Seller
-  - Admin
-- Service
-- Spike
-
-Those in **bold** being the ones you need right now
+# Credits:
+- Pouria Rezaei
+- Nathan Skinner
+- Riley Arthur
+- Aaron Zeile
+- Austin Nguyen
