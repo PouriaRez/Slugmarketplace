@@ -1,6 +1,5 @@
 # SlugMarketplace
-- Slugmarketplace.com
-
+[SlugMarketplace.com](https://slugmarketplace.com)
 # Credits:
 - Pouria Rezaei
 - Nathan Skinner
